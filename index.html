@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLAVOR · restaurant management</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="logo-area">
+                <i class="fas fa-utensils"></i>
+                <span class="logo-text">flavor<span class="highlight">flow</span></span>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="#"><i class="fas fa-th-large"></i> Dashboard</a></li>
+                    <li><a href="#"><i class="fas fa-clipboard-list"></i> Orders</a></li>
+                    <li><a href="#"><i class="fas fa-utensil-spoon"></i> Menu</a></li>
+                    <li><a href="#"><i class="fas fa-users"></i> Staff</a></li>
+                    <li><a href="#"><i class="fas fa-chair"></i> Tables</a></li>
+                    <li><a href="#"><i class="fas fa-chart-line"></i> Analytics</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="staff-card">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop&crop=face" alt="manager">
+                    <div>
+                        <p class="staff-name">Prabin Wagle</p>
+                        <p class="staff-role">Manager</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <!-- TOP HEADER -->
+            <header class="top-header">
+                <div class="header-left">
+                    <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+                    <h1>Welcome back, Prabin 👋</h1>
+                </div>
+                <div class="header-right">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search orders, menu...">
+                    </div>
+                    <div class="notification-badge">
+                        <i class="far fa-bell"></i>
+                        <span class="badge">4</span>
+                    </div>
+                    <div class="avatar">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop&crop=face" alt="avatar">
+                    </div>
+                </div>
+            </header>
+
+            <!-- STATS CARDS -->
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon green">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <div class="stat-detail">
+                        <h3>Today's revenue</h3>
+                        <p class="stat-number">$3,284</p>
+                        <span class="stat-trend positive"><i class="fas fa-arrow-up"></i> +12.3%</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon blue">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <div class="stat-detail">
+                        <h3>Active orders</h3>
+                        <p class="stat-number">24</p>
+                        <span class="stat-trend"><i class="fas fa-clock"></i> 6 pending</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon orange">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-detail">
+                        <h3>Guests today</h3>
+                        <p class="stat-number">158</p>
+                        <span class="stat-trend"><i class="fas fa-arrow-up"></i> +8</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon purple">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="stat-detail">
+                        <h3>Avg. rating</h3>
+                        <p class="stat-number">4.8</p>
+                        <span class="stat-trend positive"><i class="fas fa-arrow-up"></i> 0.3</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DASHBOARD WIDGETS GRID -->
+            <div class="dashboard-grid">
+                <!-- LEFT COLUMN: ORDERS & RESERVATIONS -->
+                <div class="grid-col">
+                    <!-- Recent orders -->
+                    <div class="card recent-orders">
+                        <div class="card-header">
+                            <h2><i class="fas fa-truck"></i> Recent orders</h2>
+                            <a href="#" class="view-link">View all <i class="fas fa-chevron-right"></i></a>
+                        </div>
+                        <div class="order-list">
+                            <div class="order-item">
+                                <div class="order-info">
+                                    <span class="table-tag">Table 12</span>
+                                    <span class="order-items">4 x Margherita, 2 x Pasta</span>
+                                </div>
+                                <div class="order-meta">
+                                    <span class="order-time">5 min ago</span>
+                                    <span class="status-badge preparing">Preparing</span>
+                                </div>
+                            </div>
+                            <div class="order-item">
+                                <div class="order-info">
+                                    <span class="table-tag">Table 5</span>
+                                    <span class="order-items">2 x Caesar salad, 1 x Steak</span>
+                                </div>
+                                <div class="order-meta">
+                                    <span class="order-time">12 min ago</span>
+                                    <span class="status-badge ready">Ready</span>
+                                </div>
+                            </div>
+                            <div class="order-item">
+                                <div class="order-info">
+                                    <span class="table-tag">Table 8</span>
+                                    <span class="order-items">3 x Burger, 2 x Fries</span>
+                                </div>
+                                <div class="order-meta">
+                                    <span class="order-time">21 min ago</span>
+                                    <span class="status-badge new">New</span>
+                                </div>
+                            </div>
+                            <div class="order-item">
+                                <div class="order-info">
+                                    <span class="table-tag">Takeaway</span>
+                                    <span class="order-items">1 x Tiramisu, 2 x Coffee</span>
+                                </div>
+                                <div class="order-meta">
+                                    <span class="order-time">33 min ago</span>
+                                    <span class="status-badge completed">Completed</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Reservations -->
+                    <div class="card reservations">
+                        <div class="card-header">
+                            <h2><i class="fas fa-calendar-alt"></i> Today's reservations</h2>
+                            <a href="#" class="view-link">Manage</a>
+                        </div>
+                        <div class="reservation-list">
+                            <div class="res-item">
+                                <div class="res-person">
+                                    <i class="fas fa-user-circle"></i>
+                                    <div>
+                                        <p class="res-name">Sophia Martinez</p>
+                                        <span class="res-table">Table 7 · 4 pax</span>
+                                    </div>
+                                </div>
+                                <span class="res-time">7:30 PM</span>
+                            </div>
+                            <div class="res-item">
+                                <div class="res-person">
+                                    <i class="fas fa-user-circle"></i>
+                                    <div>
+                                        <p class="res-name">James Kim</p>
+                                        <span class="res-table">Table 3 · 2 pax</span>
+                                    </div>
+                                </div>
+                                <span class="res-time">8:00 PM</span>
+                            </div>
+                            <div class="res-item">
+                                <div class="res-person">
+                                    <i class="fas fa-user-circle"></i>
+                                    <div>
+                                        <p class="res-name">Olivia Chen</p>
+                                        <span class="res-table">VIP lounge · 6 pax</span>
+                                    </div>
+                                </div>
+                                <span class="res-time">8:30 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN: MENU & POPULAR ITEMS -->
+                <div class="grid-col">
+                    <!-- menu overview -->
+                    <div class="card menu-preview">
+                        <div class="card-header">
+                            <h2><i class="fas fa-utensil-spoon"></i> Top selling items</h2>
+                            <a href="#" class="view-link">Full menu</a>
+                        </div>
+                        <div class="menu-items">
+                            <div class="menu-item">
+                                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=80&h=80&fit=crop" alt="pizza">
+                                <div class="menu-detail">
+                                    <span class="menu-name">Margherita pizza</span>
+                                    <span class="menu-category">Italian</span>
+                                </div>
+                                <span class="menu-price">$18.50</span>
+                                <span class="menu-sold">128 orders</span>
+                            </div>
+                            <div class="menu-item">
+                                <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=80&h=80&fit=crop" alt="burger">
+                                <div class="menu-detail">
+                                    <span class="menu-name">Classic burger</span>
+                                    <span class="menu-category">American</span>
+                                </div>
+                                <span class="menu-price">$14.90</span>
+                                <span class="menu-sold">97 orders</span>
+                            </div>
+                            <div class="menu-item">
+                                <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=80&h=80&fit=crop" alt="pasta">
+                                <div class="menu-detail">
+                                    <span class="menu-name">Pomodoro pasta</span>
+                                    <span class="menu-category">Italian</span>
+                                </div>
+                                <span class="menu-price">$16.20</span>
+                                <span class="menu-sold">85 orders</span>
+                            </div>
+                            <div class="menu-item">
+                                <img src="https://images.unsplash.com/photo-1635322966219-b75ed372eb01?w=80&h=80&fit=crop" alt="ramen">
+                                <div class="menu-detail">
+                                    <span class="menu-name">Tonkotsu ramen</span>
+                                    <span class="menu-category">Japanese</span>
+                                </div>
+                                <span class="menu-price">$19.80</span>
+                                <span class="menu-sold">64 orders</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- staff on duty & quick actions -->
+                    <div class="card staff-duty">
+                        <div class="card-header">
+                            <h2><i class="fas fa-user-tie"></i> Staff on duty</h2>
+                            <span class="badge-shift">6 active</span>
+                        </div>
+                        <div class="staff-avatars">
+                            <div class="staff-avatar">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face" alt="staff">
+                                <span>Marco</span>
+                                <small>Chef</small>
+                            </div>
+                            <div class="staff-avatar">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face" alt="staff">
+                                <span>Leila</span>
+                                <small>Waiter</small>
+                            </div>
+                            <div class="staff-avatar">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=face" alt="staff">
+                                <span>David</span>
+                                <small>Bartender</small>
+                            </div>
+                            <div class="staff-avatar">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&h=80&fit=crop&crop=face" alt="staff">
+                                <span>Anna</span>
+                                <small>Host</small>
+                            </div>
+                            <div class="staff-avatar more">
+                                <i class="fas fa-plus"></i>
+                                <span>+2</span>
+                            </div>
+                        </div>
+                        <div class="quick-actions">
+                            <button class="quick-btn"><i class="fas fa-plus-circle"></i> New order</button>
+                            <button class="quick-btn secondary"><i class="fas fa-chair"></i> Reserve table</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BOTTOM TABLE OVERVIEW -->
+            <div class="card table-status">
+                <div class="card-header">
+                    <h2><i class="fas fa-chair"></i> Floor plan · tables</h2>
+                    <div class="table-filters">
+                        <span class="table-filter active">All</span>
+                        <span class="table-filter">Free</span>
+                        <span class="table-filter">Occupied</span>
+                        <span class="table-filter">Reserved</span>
+                    </div>
+                </div>
+                <div class="table-grid">
+                    <div class="table-item free">
+                        <span class="table-number">T1</span>
+                        <span class="table-capacity">2 pax</span>
+                        <span class="table-status-text">Free</span>
+                    </div>
+                    <div class="table-item occupied">
+                        <span class="table-number">T2</span>
+                        <span class="table-capacity">4 pax</span>
+                        <span class="table-status-text">Occupied</span>
+                    </div>
+                    <div class="table-item reserved">
+                        <span class="table-number">T3</span>
+                        <span class="table-capacity">2 pax</span>
+                        <span class="table-status-text">Reserved</span>
+                    </div>
+                    <div class="table-item occupied">
+                        <span class="table-number">T4</span>
+                        <span class="table-capacity">6 pax</span>
+                        <span class="table-status-text">Occupied</span>
+                    </div>
+                    <div class="table-item free">
+                        <span class="table-number">T5</span>
+                        <span class="table-capacity">4 pax</span>
+                        <span class="table-status-text">Free</span>
+                    </div>
+                    <div class="table-item free">
+                        <span class="table-number">T6</span>
+                        <span class="table-capacity">2 pax</span>
+                        <span class="table-status-text">Free</span>
+                    </div>
+                    <div class="table-item reserved">
+                        <span class="table-number">T7</span>
+                        <span class="table-capacity">4 pax</span>
+                        <span class="table-status-text">Reserved</span>
+                    </div>
+                    <div class="table-item occupied">
+                        <span class="table-number">T8</span>
+                        <span class="table-capacity">2 pax</span>
+                        <span class="table-status-text">Occupied</span>
+                    </div>
+                    <div class="table-item vip">
+                        <span class="table-number">VIP</span>
+                        <span class="table-capacity">8 pax</span>
+                        <span class="table-status-text">Reserved</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
